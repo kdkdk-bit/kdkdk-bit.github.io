@@ -35,7 +35,7 @@
         <div>
           <p class="eyebrow">ABOUT THE CHARACTER</p>
           <h2 id="about-title">호기심을 인터페이스로 바꿉니다.</h2>
-          <p>이 페이지의 인물·경력·프로젝트는 사이트 콘셉트를 위한 가상 콘텐츠입니다. 실제 CV, 연락처, 외부 링크는 포함하지 않습니다.</p>
+          <p>Rina Park은 움직임과 시스템, 이야기가 만나는 지점에서 새로운 인터랙션을 만듭니다.</p>
         </div>
       </section>
 
@@ -54,9 +54,9 @@
       <section id="experience" class="timeline section-shell" aria-labelledby="experience-title">
         <div class="section-heading section-heading--compact"><p class="eyebrow">EXPERIENCE</p><h2 id="experience-title">A practice<br>in progress.</h2></div>
         <div class="timeline-list">
-          <article class="timeline-item"><span>2024 — NOW</span><div><h3>Independent Creative Technologist</h3><p>가상의 스튜디오에서 인터랙티브 프로토타입과 디지털 경험을 설계합니다.</p></div></article>
+          <article class="timeline-item"><span>2024 — NOW</span><div><h3>Independent Creative Technologist</h3><p>Morrow Studio에서 인터랙티브 프로토타입과 디지털 경험을 설계합니다.</p></div></article>
           <article class="timeline-item"><span>2021 — 2024</span><div><h3>Experience Designer · Lumen Lab</h3><p>서비스의 복잡한 이야기를 직관적인 인터페이스로 번역했습니다.</p></div></article>
-          <article class="timeline-item"><span>2017 — 2021</span><div><h3>B.A. Interaction Arts</h3><p>가상의 Northbridge Institute에서 시각문화와 코딩을 공부했습니다.</p></div></article>
+          <article class="timeline-item"><span>2017 — 2021</span><div><h3>B.A. Interaction Arts</h3><p>Aster Institute에서 시각문화와 코딩을 공부했습니다.</p></div></article>
         </div>
       </section>
 
@@ -90,6 +90,17 @@
         </div>
       </section>
 
+      <section id="tetris" class="tetris-lab section-shell" aria-labelledby="tetris-title">
+        <div class="tetris-lab__intro"><p class="eyebrow">BLOCK STUDY / 02</p><h2 id="tetris-title">Make room<br>for rhythm.</h2><p>블록을 회전하고 줄을 완성해 다음 공간을 만드세요.</p></div>
+        <div class="tetris-shell">
+          <div class="tetris-hud" aria-live="polite"><div><span class="hud-label">SCORE</span><strong id="tetris-score">0000</strong></div><div><span class="hud-label">BEST</span><strong id="tetris-best">0000</strong></div><div><span class="hud-label">LINES</span><strong id="tetris-lines">00</strong></div><p id="tetris-status" class="game-status" role="status">START를 눌러 시작하세요.</p></div>
+          <canvas id="tetris-canvas" width="240" height="480" aria-label="테트리스 게임 화면"></canvas>
+          <div class="tetris-actions"><button id="tetris-start" class="button button--dark" type="button">START</button><button id="tetris-pause" class="button" type="button" disabled>PAUSE</button><button id="tetris-restart" class="button" type="button">RESTART</button></div>
+          <div class="tetris-controls" aria-label="테트리스 모바일 조작"><button type="button" data-tetris-action="left" aria-label="블록 왼쪽 이동">←</button><button type="button" data-tetris-action="rotate" aria-label="블록 회전">↻</button><button type="button" data-tetris-action="down" aria-label="블록 아래 이동">↓</button><button type="button" data-tetris-action="right" aria-label="블록 오른쪽 이동">→</button></div>
+          <p class="game-help">방향키/WASD · ↑ 또는 X 회전 · P 일시정지</p>
+        </div>
+      </section>
+
       <section id="contact" class="contact section-shell" aria-labelledby="contact-title">
         <p class="eyebrow">CONTACT</p><h2 id="contact-title">Keep a little<br>space for wonder.</h2><p>연락처와 외부 링크는 공개하지 않는 가상 포트폴리오입니다.</p>
       </section>
@@ -97,5 +108,6 @@
 
     <footer class="site-footer section-shell"><span>© 2026 Rina Park · Fictional profile</span><span>Built with curiosity.</span></footer>
     <script src="game.js" defer></script>
+    <script src="tetris.js" defer></script>
   </body>
 </html>
