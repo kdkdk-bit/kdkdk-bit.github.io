@@ -3,28 +3,31 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="가상의 크리에이티브 엔지니어 포트폴리오">
-    <title>Rina Park — Creative Engineer</title>
+    <meta name="description" content="Rina Park의 가상 크리에이티브 엔지니어 포트폴리오와 지렁이 게임">
+    <title>Rina Park — Creative Technologist</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Rina Park 홈">RP<span>.</span></a>
+      <a class="brand" href="#home" aria-label="Rina Park 홈">RP<span>.</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">메뉴</button>
       <nav id="primary-nav" class="primary-nav" aria-label="주요 메뉴">
         <a href="#about">About</a>
-        <a href="#work">Work</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
         <a href="#games">Games</a>
       </nav>
     </header>
 
-    <main id="top">
+    <main id="home">
       <section class="hero section-shell" aria-labelledby="hero-title">
         <p class="eyebrow">FICTIONAL CREATIVE ENGINEER</p>
         <h1 id="hero-title">Ideas in motion,<br><em>made tangible.</em></h1>
-        <p class="hero-copy">가상의 인물 Rina Park은 인터랙션과 시각적 경험을 연결하는 크리에이티브 엔지니어입니다.</p>
-        <a class="text-link" href="#work">작업 둘러보기 <span aria-hidden="true">↗</span></a>
+        <p class="hero-copy">가상의 인물 Rina Park은 인터랙션과 시각적 경험을 연결하는 크리에이티브 테크놀로지스트입니다.</p>
+        <div class="hero-actions"><a class="button button--dark" href="#work">작업 둘러보기 <span aria-hidden="true">↗</span></a><a class="text-link" href="#games">게임 플레이 <span aria-hidden="true">↓</span></a></div>
       </section>
 
       <section id="about" class="profile-card section-shell" aria-labelledby="about-title">
@@ -48,16 +51,51 @@
         </div>
       </section>
 
+      <section id="experience" class="timeline section-shell" aria-labelledby="experience-title">
+        <div class="section-heading section-heading--compact"><p class="eyebrow">EXPERIENCE</p><h2 id="experience-title">A practice<br>in progress.</h2></div>
+        <div class="timeline-list">
+          <article class="timeline-item"><span>2024 — NOW</span><div><h3>Independent Creative Technologist</h3><p>가상의 스튜디오에서 인터랙티브 프로토타입과 디지털 경험을 설계합니다.</p></div></article>
+          <article class="timeline-item"><span>2021 — 2024</span><div><h3>Experience Designer · Lumen Lab</h3><p>서비스의 복잡한 이야기를 직관적인 인터페이스로 번역했습니다.</p></div></article>
+          <article class="timeline-item"><span>2017 — 2021</span><div><h3>B.A. Interaction Arts</h3><p>가상의 Northbridge Institute에서 시각문화와 코딩을 공부했습니다.</p></div></article>
+        </div>
+      </section>
+
+      <section id="research" class="research section-shell" aria-labelledby="research-title">
+        <div><p class="eyebrow">RESEARCH NOTES</p><h2 id="research-title">Curiosity<br>as a method.</h2></div>
+        <div class="research-notes"><article><span>NOTE 01</span><h3>Playful systems</h3><p>작은 규칙이 사용자에게 큰 발견을 건네는 순간을 관찰합니다.</p></article><article><span>NOTE 02</span><h3>Soft interfaces</h3><p>움직임과 여백이 정보의 온도를 바꿀 수 있다고 믿습니다.</p></article></div>
+      </section>
+
       <section id="games" class="game-preview section-shell" aria-labelledby="games-title">
         <div>
           <p class="eyebrow">GAMES</p>
-          <h2 id="games-title">A tiny world<br>is loading.</h2>
-          <p>키보드와 모바일 스와이프로 즐기는 지렁이 게임이 곧 준비됩니다.</p>
+          <h2 id="games-title">Grow through<br>the unknown.</h2>
+          <p>방향키·WASD·스와이프로 지렁이를 움직여 별을 먹고, 적을 피하며 기록을 만들어 보세요.</p>
         </div>
-        <div class="game-placeholder" role="status" aria-live="polite">GAME<br>PREP</div>
+        <div class="game-placeholder" aria-hidden="true"><span>✦</span></div>
+      </section>
+
+      <section class="game-lab section-shell" aria-labelledby="game-board-title">
+        <div class="game-lab__topline"><div><p class="eyebrow">WORM RUN / 01</p><h2 id="game-board-title">Feed the loop.</h2></div><p class="game-note">적과 부딪히면 체력이 줄어듭니다.<br>최고 점수를 갱신해 보세요.</p></div>
+        <div class="game-shell">
+          <div class="game-hud" aria-live="polite">
+            <div><span class="hud-label">SCORE</span><strong id="game-score">0000</strong></div>
+            <div><span class="hud-label">BEST</span><strong id="game-best">0000</strong></div>
+            <div class="health-panel"><span class="hud-label">HEALTH</span><div id="health-bar" class="health-bar" aria-label="체력 4칸"><span></span><span></span><span></span><span></span></div></div>
+            <p id="game-status" class="game-status" role="status">START를 눌러 게임을 시작하세요.</p>
+          </div>
+          <canvas id="worm-canvas" width="720" height="432" aria-label="지렁이 게임 화면"></canvas>
+          <div class="game-actions"><button id="game-start" class="button button--dark" type="button">START</button><button id="game-pause" class="button" type="button" disabled>PAUSE</button><button id="game-restart" class="button" type="button">RESTART</button></div>
+          <div class="mobile-controls" aria-label="모바일 게임 조작"><button type="button" data-direction="up" aria-label="위로 이동">↑</button><div><button type="button" data-direction="left" aria-label="왼쪽 이동">←</button><button type="button" data-direction="down" aria-label="아래로 이동">↓</button><button type="button" data-direction="right" aria-label="오른쪽 이동">→</button></div></div>
+          <p class="game-help">방향키 또는 WASD · 모바일은 버튼/스와이프 · P 일시정지</p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section-shell" aria-labelledby="contact-title">
+        <p class="eyebrow">CONTACT</p><h2 id="contact-title">Keep a little<br>space for wonder.</h2><p>연락처와 외부 링크는 공개하지 않는 가상 포트폴리오입니다.</p>
       </section>
     </main>
 
     <footer class="site-footer section-shell"><span>© 2026 Rina Park · Fictional profile</span><span>Built with curiosity.</span></footer>
+    <script src="game.js" defer></script>
   </body>
 </html>
